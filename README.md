@@ -1,7 +1,6 @@
 ### Hi there 👋, I'm Mohsan Javed
 
-⚙️ **I use daily:** JavaScript, React.js, WordPress, HTML/CSS, Git, PHP
-
+⚙️ **I use daily:** React.js, Next js, WordPress, Shopify.
 🔭 **Working on:** Custom Web Applications, React Platforms, and WordPress Solutions
 
 ✏️ **Expertise:**
