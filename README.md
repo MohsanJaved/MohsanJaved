@@ -1,22 +1,25 @@
 ### Hi there 👋, I'm Mohsan Javed
 
-⚙️ **I use daily:** React.js, Next js, WordPress, Shopify.
-🔭 **Working on:** Custom Web Applications, React Platforms, and WordPress Solutions
+Full Stack Web Developer | MERN Stack | WordPress Specialist
+
+⚙️ **I use daily:** React.js, Next.js, Node.js, WordPress, Shopify
+
+🔭 **Working on:** Custom web applications, React platforms, and WordPress solutions
 
 ✏️ **Expertise:**
-- Full-stack & WordPress Development
+- Full-Stack & WordPress Development
 - Frontend Development (React.js, Next.js, Tailwind CSS)
-- Backend & CMS Integration
+- Backend & CMS Integration (Node.js, Express.js, MongoDB)
 - Website Optimization & Performance Tuning
 
-🌱 **Learning all about:** Advanced React Architecture, Web Performance, Full-Stack Innovations
+🌱 **Learning all about:** Advanced React architecture, web performance, and full-stack innovations
 
-💬 **Ping me about:** Web Development, WordPress Customization, React Projects
+💬 **Ping me about:** Web development, WordPress customization, React projects
 
-📫 **Reach me:** [Aapka Email Yahan Likhein]
+📫 **Reach me:** mohsanrajpoot156@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohsankhan-144887279/) · [Portfolio](https://mohsan-main-portfolio.vercel.app/)
 
 🚀 **Notable Projects:**
-- **cerahi.com:** Custom React.js web app hosted on Vercel
-- **WordPress Solutions:** Custom themes and CyberPanel/Server integrations
+- **cerahi.com** — Custom React.js web app hosted on Vercel
+- **WordPress Solutions** — Custom themes and CyberPanel/server integrations
 
 ⚡ **Fun fact:** I love turning complex ideas into clean, functional code!
